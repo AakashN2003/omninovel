@@ -63,8 +63,8 @@ Port: 5432
 [✓] Universe CRUD
 [✓] Character CRUD
 [✓] Novel CRUD
+[✓] Chapter CRUD
 
-[ ] Chapter CRUD
 [ ] Memory CRUD
 [ ] Frontend Dashboard
 [ ] Novel Generator
